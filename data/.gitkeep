@@ -1,0 +1,9 @@
+# Pasta de dados do Affiliate Bot
+# Esta pasta armazena dados locais JSON do bot
+
+# Arquivos gerados automaticamente:
+# - produtos_coletados.json: produtos coletados pelo bot
+# - vendas_publicadas.json: histórico de publicações
+# - products_cache.csv: fallback local se Google Sheets indisponível
+
+# Não删除 esta pasta vazia!
